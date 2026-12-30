@@ -1,0 +1,38 @@
+NYX & LUNA: THE BORROWED SKY
+Version {version}
+
+Luna missed the midnight train, and somebody has borrowed the sky.
+
+PLAY
+
+1. Extract the files to a folder you plan to keep.
+2. Open index.html in a desktop browser with hardware acceleration.
+
+That is all. The whole game is inside that one file. It never needs the
+internet.
+
+CONTROLS
+
+W A S D            Move
+Click, then mouse  Look around
+Space              Jump, and again in midair
+Shift              Sprint
+E                  Talk, enter, use
+L                  Talk to Luna or ask her the way
+T                  Face the next place to go
+J                  Journal
+G                  Map, all controls and settings
+
+A controller works too. The game then shows its buttons.
+
+SAVES
+
+The game saves by itself in your browser. Moving or renaming the file, using a
+private window or clearing the browser's data can separate you from your save.
+To update, close the game and put the new index.html in the same folder.
+
+IF IT RUNS SLOWLY
+
+Press G and choose the Light detail under Settings.
+
+Made by Voelori. The licence of Three.js is in LICENSES.txt.
